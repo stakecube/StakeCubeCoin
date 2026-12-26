@@ -300,13 +300,6 @@ public:
         vSeeds.emplace_back("n3.stakecube.net");
         vSeeds.emplace_back("n2.scc.tips");
         vSeeds.emplace_back("n3.scc.tips");
-        vSeeds.emplace_back("207.180.210.172");
-        vSeeds.emplace_back("207.180.200.238");
-        vSeeds.emplace_back("167.86.103.116");
-        vSeeds.emplace_back("167.86.110.26");
-        vSeeds.emplace_back("173.249.60.78");
-        vSeeds.emplace_back("167.86.89.31");
-        vSeeds.emplace_back("173.249.51.179");
 
         // StakeCubeCoin addresses start with 's'
         base58Prefixes[PUBKEY_ADDRESS] = std::vector<unsigned char>(1,125);
