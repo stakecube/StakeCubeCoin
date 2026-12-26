@@ -29,7 +29,6 @@ PATTERN_ONION = re.compile(r"^([abcdefghijklmnopqrstuvwxyz234567]{16}\.onion):(\
 def parseip(ip):
     m = PATTERN_IPV4.match(ip)
     sortkey = None
-    ip = None
     if m is None:
         m = PATTERN_IPV6.match(ip)
         if m is None:
